@@ -1,6 +1,4 @@
-# Welcome to the phpkata
-
-## What  is a Kata
+## What is a Kata
 
 Kata originates from [martial arts](https://en.wikipedia.org/wiki/Kata). It is meant to help a student to master a movement using repetition.
 
