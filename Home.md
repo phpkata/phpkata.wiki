@@ -10,5 +10,6 @@ We will try to port as many katas from:
 
 * [codekata.com](http://codekata.com) as soon as possible
 * [codekatas.org](http://www.codekatas.org/)
+* [The ultimate code kata](https://blog.codinghorror.com/the-ultimate-code-kata/)
 
 [Contributing](https://github.com/phpkata/phpkata/wiki/Contributing) is always welcome ;)
