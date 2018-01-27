@@ -1,4 +1,16 @@
-Welcome to the phpkata wiki!
+# Welcome to the phpkata
 
-* [Define your own Kata](https://github.com/phpkata/phpkata/wiki/custom-kata)
-* [Define your own Expectations](https://github.com/phpkata/phpkata/wiki/custom-expectation)
+## What  is a Kata
+
+Kata originates from [martial arts](https://en.wikipedia.org/wiki/Kata). It is meant to help a student to master a movement using repetition.
+
+In [programming](https://en.wikipedia.org/wiki/Kata_(programming)), the same pattern applies.
+
+## References
+
+We will try to port as many katas from: 
+
+* [codekata.com](http://codekata.com) as soon as possible
+* [codekatas.org](http://www.codekatas.org/)
+
+[Help](https://github.com/phpkata/phpkata/wiki/Contributing) is always welcome ;)
