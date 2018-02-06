@@ -10,4 +10,11 @@ $runner->registerKata(new YourCustomKata()); // Needs to implement the Kata inte
 
 ## Using configuration
 
-Not implemented yet, see https://github.com/phpkata/phpkata/issues/15
+Using the configuration file, you may add new kata to be registered.
+
+```
+# In config .yml file 
+default:
+    classes: 
+        - \Full\Path\To\Kata # Will be instanciated without arguments in `__construt()`.
+```
