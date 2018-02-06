@@ -2,7 +2,7 @@
 
 ## Using injection
 
-To inject your custom Kata, you need to edit the `phpkata` file at the root of your filesystem. (Until [configuration](https://github.com/phpkata/phpkata/issues/15) is fixed).
+To inject your custom Kata, you need to edit the `phpkata` file at the root of your filesystem. 
 
 ```php
 # In ./phpkata script
